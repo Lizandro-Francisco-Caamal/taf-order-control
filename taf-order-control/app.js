@@ -1,0 +1,1 @@
+const client=document.querySelector('#cliente');if(client){const sync=()=>{const box=document.querySelector('#newclient');box.hidden=!!client.value;box.querySelectorAll('input,select').forEach(e=>{e.disabled=!!client.value;});};client.addEventListener('change',sync);client.form.addEventListener('reset',()=>setTimeout(sync,0));sync();}

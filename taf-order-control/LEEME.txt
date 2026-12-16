@@ -1,0 +1,20 @@
+TAF ORDER CONTROL — Proyecto académico, versión local
+
+INSTALACIÓN EN WINDOWS CON XAMPP
+1. Instala XAMPP con PHP 8.1 o superior y MariaDB/MySQL. Inicia Apache y MySQL.
+2. Extrae la carpeta taf-order-control en C:\xampp\htdocs\ (no abras el PHP haciendo doble clic).
+3. Abre http://localhost/phpmyadmin/ y usa Importar para seleccionar schema.sql de la carpeta.
+4. Abre http://localhost/taf-order-control/ en Chrome. Crea tu usuario administrador y una contraseña de al menos 10 caracteres. No hay contraseña predeterminada.
+5. Inicia sesión y registra un pedido de prueba con datos ficticios. Si MySQL usa otro puerto o contraseña, modifica config.php.
+
+PRUEBA SUGERIDA
+Registra referencia DEMO-001, producto Tenis de prueba, talla 27, cliente Cliente Demo, teléfono 0000000000. Selecciona el pedido, cambia a En tránsito, luego Recibido en tienda indicando fecha de recepción. Registra un aviso manual, cambia a Pendiente de entrega y después Entregado. Comprueba el historial, filtros, clientes y reportes. Exporta CSV o imprime a PDF desde el navegador.
+
+ALCANCE
+PHP, HTML, CSS, JavaScript y MySQL/MariaDB. Diseño adaptable sin dependencias externas; no requiere Figma ni Bootstrap para ejecutar. Un administrador inicial, contraseña cifrada mediante hash, sesiones, consultas preparadas y protección CSRF. No envía mensajes automáticamente ni se conecta a TAF. No incluye gestión multiusuario, edición de datos maestros ni integración oficial. Para uso real requiere autorización, revisión de seguridad, HTTPS, permisos y copias de seguridad; no publicar con la configuración local de root. Exporta la base desde phpMyAdmin para respaldo. No utilizar datos reales en pruebas.
+
+VERIFICACIÓN: sintaxis PHP comprobada. La conexión y flujo completo con MySQL deben probarse en XAMPP, pues el entorno de creación no dispone del controlador MySQL ni del servidor de base de datos.
+
+
+DATOS DE DEMOSTRACIÓN
+Importa datos_demo.sql después de schema.sql desde phpMyAdmin. Contiene 15 clientes y 30 pedidos ficticios con historial. No modifica pedidos existentes ni crea usuarios. Puedes repetir la importación sin duplicar los pedidos de ejemplo. No contactar los datos ficticios.
